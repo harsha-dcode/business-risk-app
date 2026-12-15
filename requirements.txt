@@ -1,0 +1,10 @@
+pandas
+numpy
+duckdb
+scikit-learn
+scipy
+statsmodels
+optuna
+streamlit
+requests
+pytest
